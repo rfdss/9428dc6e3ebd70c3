@@ -1,0 +1,17 @@
+{
+  "name": "neonhealth-agent-puzzle",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "rfdss",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "ws": "^8.19.0"
+  }
+}
